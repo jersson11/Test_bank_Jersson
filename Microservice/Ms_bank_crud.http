@@ -1,0 +1,6 @@
+@Ms_bank_crud_HostAddress = http://localhost:5211
+
+GET {{Ms_bank_crud_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

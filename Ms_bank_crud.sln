@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ms_bank_crud", "Microservice\Ms_bank_crud.csproj", "{05BEB17D-8CCB-2003-5B0B-99B23550AFE4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ms_bank_crud.Tests", "Microservice.Tests\Ms_bank_crud.Tests.csproj", "{63A785EA-2D46-7AB8-4353-F997F30E7AC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05BEB17D-8CCB-2003-5B0B-99B23550AFE4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05BEB17D-8CCB-2003-5B0B-99B23550AFE4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05BEB17D-8CCB-2003-5B0B-99B23550AFE4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05BEB17D-8CCB-2003-5B0B-99B23550AFE4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{63A785EA-2D46-7AB8-4353-F997F30E7AC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63A785EA-2D46-7AB8-4353-F997F30E7AC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63A785EA-2D46-7AB8-4353-F997F30E7AC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63A785EA-2D46-7AB8-4353-F997F30E7AC5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36340AF2-EC62-418D-9D13-5CAD5BB55CF4}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+[DEFAULT]
+user = ocid1.user.oc1..aaaaaaaayzgyhxwbybngxkpbtfptfscyhsrop7j6byakxytu5j27qmxptxgq
+fingerprint = 7f:57:2f:97:77:8a:35:d1:b0:0f:8a:30:81:cc:4b:8a
+tenancy = ocid1.tenancy.oc1..aaaaaaaaq5qodd6u5xat6ht6zr543e27e7hxgr52e6dm4ieao2tq6t32tnda
+region = sa-bogota-1
+key_file = /app/ConfigOCI/dbuelvas@infodoc.com.co_2025-03-10T16_46_25.716Z.pem
