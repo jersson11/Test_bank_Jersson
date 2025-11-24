@@ -7,7 +7,7 @@ WORKDIR /app
 EXPOSE 8080
 EXPOSE 8081
 
-ENV CONNECTION_STRING="Data Source=190.85.173.26,1433;Initial Catalog=FinancialAppDB;User ID=sgdea;Password=Infodoc2020..;Trust Server Certificate=True;"
+ENV CONNECTION_STRING="Data Source=190.85.173.26,1433;Initial Catalog=FinancialAppDB;User ID=dboBank;Password=slizp4TG7iVLEgV1u7OY;Trust Server Certificate=True;"
 ENV CONNECTION_STRING_POSTGRES ="Host=190.85.173.26;Port=5432;Database=SGDEA_QA;Username=prod_iam_user;Password=FX6ZyJuCYIbr6kxsnV9O69C0TqyiaDiQ"
 ENV OCI_CONFIG_PATH="/app/ConfigOCI/config_oci"
 ENV OCI_LOG_GROUP="ocid1.log.oc1.sa-bogota-1.amaaaaaap4ssztiaw5ofhgzqz6ihvvhjppf5mwzmrq4un6dkslhkrr76ntjq"
@@ -31,7 +31,7 @@ RUN dotnet publish "./Ms_bank_crud.csproj" -c $BUILD_CONFIGURATION -o /app/publi
 FROM base AS final
 WORKDIR /app
 
-ENV CONNECTION_STRING="Data Source=190.85.173.26,1433;Initial Catalog=FinancialAppDB;User ID=sgdea;Password=Infodoc2020..;Trust Server Certificate=True;"
+ENV CONNECTION_STRING="Data Source=190.85.173.26,1433;Initial Catalog=FinancialAppDB;User ID=dboBank;Password=slizp4TG7iVLEgV1u7OY;Trust Server Certificate=True;"
 ENV CONNECTION_STRING_POSTGRES ="Host=190.85.173.26;Port=5432;Database=SGDEA_QA;Username=prod_iam_user;Password=FX6ZyJuCYIbr6kxsnV9O69C0TqyiaDiQ"
 ENV OCI_CONFIG_PATH="/app/ConfigOCI/config_oci"
 ENV OCI_LOG_GROUP="ocid1.log.oc1.sa-bogota-1.amaaaaaap4ssztiaw5ofhgzqz6ihvvhjppf5mwzmrq4un6dkslhkrr76ntjq"
